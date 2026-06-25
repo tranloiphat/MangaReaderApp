@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.MangaReaderApp">
+        <activity
+            android:name=".viewmodel.categoryMangaDetailsAct"
+            android:exported="true" >
+
+        </activity>
+        <activity android:name=".viewmodel.QuanLyTruyenAct"  android:exported="true"/>
+        <activity android:name=".viewmodel.AdminAct" android:exported="true"/>
+        <activity android:name=".viewmodel.ChapterListAct"
+            android:exported="true" />
+        <activity android:name=".viewmodel.SuaTruyenAct" android:exported="true"/>
+        <activity android:name=".viewmodel.ThemTruyenAct" android:exported="true"/>
+
+        <activity android:name=".viewmodel.CategoryAct" android:exported="true"/>
+        <activity android:name=".viewmodel.ForgotAct" android:exported="true"/>
+        <activity
+            android:name=".viewmodel.PasswordAct"
+            android:exported="true" />
+        <activity
+            android:name=".viewmodel.InformationAct"
+            android:exported="true" />
+        <activity
+            android:name=".viewmodel.ViewMangaAct"
+            android:exported="true" />
+        <activity
+            android:name=".viewmodel.MangaDetailsAct"
+            android:exported="true" />
+        <activity
+            android:name=".viewmodel.FavoriteAct"
+            android:exported="true" />
+        <activity android:name=".viewmodel.GoogleLoginAct" android:exported="true"/>
+        <activity android:name=".viewmodel.RegisterAct" android:exported="true"/>
+        <activity android:name=".viewmodel.MangaAct" android:exported="true"/>
+        <activity android:name=".viewmodel.LoginAct" android:exported="true"/>
+        <activity
+            android:name=".SplashScreen"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <meta-data
+            android:name="preloaded_fonts"
+            android:resource="@array/preloaded_fonts" />
+    </application>
+
+</manifest>

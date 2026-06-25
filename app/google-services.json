@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "743229958050",
+    "firebase_url": "https://truyenhay-51e42-default-rtdb.firebaseio.com",
+    "project_id": "truyenhay-51e42",
+    "storage_bucket": "truyenhay-51e42.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:743229958050:android:31fe058d978d77b61134fb",
+        "android_client_info": {
+          "package_name": "com.example.truyenhay"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA111n_A49g6Y0oh1BEAUjLVLSJUUx407Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:743229958050:android:addaab5b9c7270c21134fb",
+        "android_client_info": {
+          "package_name": "com.tranloiphat.mangareaderapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA111n_A49g6Y0oh1BEAUjLVLSJUUx407Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

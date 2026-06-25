@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_admin_dashboard"
+            android:icon="@drawable/icons8_home_24px"
+            android:title="Trang chủ admin" />
+
+        <item
+            android:id="@+id/nav_manage_comics"
+            android:icon="@drawable/logo2"
+            android:title="Quản lý truyện" />
+
+
+    </group>
+
+    <item android:title="Tài khoản">
+        <menu>
+            <item
+                android:id="@+id/nav_logout"
+                android:icon="@drawable/icons8_logout_24px"
+                android:title="Đăng xuất" />
+        </menu>
+    </item>
+</menu>

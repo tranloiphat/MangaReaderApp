@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <EditText android:id="@+id/edt_name" android:hint="Tên truyện" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+        <EditText android:id="@+id/edt_image" android:hint="Link ảnh" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+
+        <EditText
+            android:id="@+id/edt_author"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Tác giả" />
+        <EditText android:id="@+id/edt_category" android:hint="Thể loại" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+        <EditText android:id="@+id/edt_description" android:hint="Mô tả" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+        <EditText android:id="@+id/edt_backdrop" android:hint="Backdrop" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+        <EditText android:id="@+id/edt_rate" android:hint="Đánh giá" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+
+        <Button android:id="@+id/btn_add_manga"
+            android:text="Thêm truyện"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"/>
+    </LinearLayout>
+</ScrollView>
